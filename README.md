@@ -12,6 +12,9 @@ the demo can be opened from a link with nothing running.
 - **Sign-in is a demo picker.** Choose a person; there is no password.
 - Approvals use the portal's electronic signature: type the demo person's name to sign.
 
+The line manager comes from the employee's record in the QMS list, so the person raising the request
+can't choose who approves it.
+
 The pilot flow for System Access:
 
 | Raised by | Steps |
@@ -31,8 +34,8 @@ Things to try:
 4. **Delegation:** as **Morgan Reid**, open the profile menu (top right) → **My profile**, name
    **Quinn Harper** as a delegate and set today as an away day. Then sign in as Quinn: Morgan's
    line manager approvals appear in Quinn's Approvals, and the signature records "delegate for
-   Morgan Reid". Only steps assigned to Morgan by name are delegated, never QA, IT or DB steps.
-5. **Withdraw:** as **Sasha Patel**, open one of her requests that is still awaiting approval and
+   Morgan Reid". Sasha sees on the form and on the request that Quinn is covering. Only steps assigned to Morgan by name are delegated, never QA, IT or DB steps.
+5. **Withdraw:** as **Sasha Patel**, open one of their requests that is still awaiting approval and
    select **Withdraw**, with a reason. It closes as Withdrawn; once the work step is reached it can
    no longer be withdrawn.
 6. **Employees:** open someone to see their current access by system, any move or leaver flag from
